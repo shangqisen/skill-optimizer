@@ -2,7 +2,7 @@
 
 作者：悟鸣
 
-`skill-optimizer` 用于审查和优化已有 Skill，重点看触发语义、工作流门槛、资源组织、安全边界、依赖可安装性，以及 README / SKILL 的职责分层。
+`wuming-skill-optimizer` 用于审查和优化已有 Skill，重点看触发语义、工作流门槛、资源组织、安全边界、依赖可安装性，以及 README / SKILL 的职责分层。
 
 ## 为什么需要 Skill Optimizer
 

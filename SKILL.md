@@ -1,6 +1,12 @@
 ---
-name: skill-optimizer
+name: wuming-skill-optimizer
 description: 审查并优化现有 skill 的触发语义、工作流、确认门槛、资源组织、安全边界与文档分层。当用户提到“优化 skill”“检查 skill 质量”“改进某个 skill”“重构技能说明”，或明确说明要优化哪些方面时使用。默认先审查并给计划，只有在用户明确确认开始修改后才实施。
+install_source: official
+install_method: download
+skill_id: 28196e1f-1477-4fe9-b8ed-2e1bc42e5021
+enabled_at: 1786414095718
+version: 1.0.0
+name_zh: wuming-skill-optimizer
 ---
 
 # Skill Optimizer
